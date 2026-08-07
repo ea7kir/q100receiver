@@ -48,7 +48,7 @@ func (d *lmDependants_t) startLongmynd(frequency, symbolRate string) {
 
 	log.Printf("INFO longmynd will start...")
 	// d.lmExecCmd = exec.Command("./longmynd", "-S", "0.6", requestKHzStr, symbolRate)
-	d.lmExecCmd = exec.Command("./longmynd", "-S", "0.9", requestKHzStr, symbolRate) // removed -S
+	d.lmExecCmd = exec.Command("./longmynd", "-S", "0.7", requestKHzStr, symbolRate) // removed -S
 	d.lmExecCmd.Dir = config_LmFolder                                                // ie. /home/pi/Q100/longmynd/
 	if err = d.lmExecCmd.Start(); err != nil {
 		log.Printf("ERROR failed to start longmynd: %v", err)
