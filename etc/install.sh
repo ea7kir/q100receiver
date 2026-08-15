@@ -4,8 +4,8 @@
 # Orignal design by Michael, EA7KIR
 
 # CONFIFIGURATION
-GOVERSION=1.26.4
-GIOUIVERSION=v0.10.0
+GOVERSION=1.26.6
+GIOUIVERSION=v0.10.2
 
 # nmcli device
 # DEVICE         TYPE      STATE                   CONNECTION         
