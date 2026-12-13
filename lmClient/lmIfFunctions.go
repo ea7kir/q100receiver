@@ -372,6 +372,8 @@ func (d *LmData_t) id17_setEsType(esType string) {
 		switch typ {
 		case 1:
 			d.VideoCodec = "MPEG1"
+		case 6:
+			d.VideoCodec = "AV1"
 		case 16:
 			d.VideoCodec = "H.263"
 		case 27:
